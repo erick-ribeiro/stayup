@@ -85,6 +85,10 @@ final class PowerManager {
         }
     }
 
+    func clearBlockReason() {
+        blockReason = nil
+    }
+
     func start(minutes: Int?) {
         blockReason = nil
         refreshPower()

@@ -89,7 +89,7 @@ final class LogicTests: XCTestCase {
         )
         let data = try JSONEncoder().encode(event)
         let object = try JSONSerialization.jsonObject(with: data) as? [String: Any]
-        XCTAssertEqual(Set(object?.keys ?? []), ["id", "date", "kind", "message"])
+        XCTAssertEqual(Set((object ?? [:]).keys), ["id", "date", "kind", "message"])
         let text = String(decoding: data, as: UTF8.self)
         XCTAssertFalse(text.contains("senha"))
         XCTAssertFalse(text.contains("password"))

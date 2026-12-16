@@ -12,8 +12,8 @@ enum PMSetCommand {
     static let readArguments = ["-g"]
 
     static func isAllowed(_ arguments: [String]) -> Bool {
-        arguments == arguments(disablesSleep: true)
-            || arguments == arguments(disablesSleep: false)
+        arguments == Self.arguments(disablesSleep: true)
+            || arguments == Self.arguments(disablesSleep: false)
             || arguments == readArguments
     }
 }

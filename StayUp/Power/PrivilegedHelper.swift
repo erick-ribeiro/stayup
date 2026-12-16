@@ -45,7 +45,7 @@ enum PrivilegedHelper {
     }
 
     private static func alreadyRegistered(_ error: NSError) -> Bool {
-        error.domain == (kSMErrorDomain as String) && error.code == Int(kSMErrorAlreadyRegistered)
+        error.domain == SMAppServiceErrorDomain && error.code == Int(kSMErrorAlreadyRegistered)
     }
 }
 

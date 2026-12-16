@@ -255,7 +255,7 @@ struct MenuPanel: View {
     }
 
     private func requestStart(_ minutes: Int?) {
-        power.blockReason = nil
+        power.clearBlockReason()
         if settings.closedLidEnabled, !settings.heatAcknowledged {
             pendingMinutes = minutes
             showHeat = true

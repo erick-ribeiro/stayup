@@ -19,8 +19,8 @@ final class SleepAssertion {
         if isHeld { return }
         var id = IOPMAssertionID(0)
         let result = IOPMAssertionCreateWithName(
-            kIOPMAssertionTypePreventSystemSleep,
-            kIOPMAssertionLevelOn,
+            kIOPMAssertionTypePreventSystemSleep as CFString,
+            IOPMAssertionLevel(kIOPMAssertionLevelOn),
             "StayUp" as CFString,
             &id
         )

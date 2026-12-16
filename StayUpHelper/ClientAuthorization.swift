@@ -1,11 +1,15 @@
 import Foundation
+import ObjectiveC
 import Security
 
 enum ClientAuthorization {
     /// Aceita só os binários StayUp e StayUpLoginCheck dentro deste mesmo .app,
     /// com a assinatura íntegra. Um processo qualquer do usuário não passa.
     static func authorize(_ connection: NSXPCConnection) -> Bool {
-        let token = connection.auditToken
+        guard let token = auditToken(of: connection) else {
+            log("auditToken indisponível")
+            return false
+        }
         guard let code = code(for: token) else {
             log("sem SecCode para o cliente")
             return false
@@ -52,6 +56,18 @@ enum ClientAuthorization {
             .deletingLastPathComponent()
     }
 
+    /// O SDK 27 não declara `auditToken` no header, mas o método segue em
+    /// `NSXPCConnection`. O PID sozinho pode ser reaproveitado; o token não.
+    private static func auditToken(of connection: NSXPCConnection) -> audit_token_t? {
+        let selector = NSSelectorFromString("auditToken")
+        guard let method = class_getInstanceMethod(NSXPCConnection.self, selector) else {
+            return nil
+        }
+        typealias AuditTokenMethod = @convention(c) (AnyObject, Selector) -> audit_token_t
+        let function = unsafeBitCast(method_getImplementation(method), to: AuditTokenMethod.self)
+        return function(connection, selector)
+    }
+
     private static func code(for token: audit_token_t) -> SecCode? {
         var token = token
         let data = withUnsafeBytes(of: &token) { Data($0) }
@@ -88,11 +104,11 @@ enum ClientAuthorization {
     }
 
     private static func ownLeafHash() -> Data? {
-        var staticCode: SecStaticCode?
-        guard SecCodeCopySelf(SecCSFlags(rawValue: 0), &staticCode) == errSecSuccess,
-              let staticCode
+        var code: SecCode?
+        guard SecCodeCopySelf(SecCSFlags(rawValue: 0), &code) == errSecSuccess,
+              let code
         else { return nil }
-        return leafHash(of: staticCode)
+        return leafHash(of: code)
     }
 
     private static func leafHash(of staticCode: SecStaticCode) -> Data? {
