@@ -1,0 +1,1120 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+
+		A5000000000000000000002D /* StayUpApp.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000001A /* StayUpApp.swift */; };
+
+		A5000000000000000000002E /* AppModel.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000000A /* AppModel.swift */; };
+
+		A5000000000000000000002F /* MenuBarLabel.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000000D /* MenuBarLabel.swift */; };
+
+		A50000000000000000000030 /* MenuPanel.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000000E /* MenuPanel.swift */; };
+
+		A50000000000000000000031 /* PowerManager.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000014 /* PowerManager.swift */; };
+
+		A50000000000000000000032 /* PowerSourceMonitor.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000015 /* PowerSourceMonitor.swift */; };
+
+		A50000000000000000000033 /* PrivilegedHelper.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000016 /* PrivilegedHelper.swift */; };
+
+		A50000000000000000000034 /* SleepAssertion.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000017 /* SleepAssertion.swift */; };
+
+		A50000000000000000000035 /* HotspotConnector.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000000F /* HotspotConnector.swift */; };
+
+		A50000000000000000000036 /* InternetProbe.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000010 /* InternetProbe.swift */; };
+
+		A50000000000000000000037 /* LocationAccess.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000011 /* LocationAccess.swift */; };
+
+		A50000000000000000000038 /* NetworkMonitor.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000012 /* NetworkMonitor.swift */; };
+
+		A50000000000000000000039 /* OnboardingView.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000013 /* OnboardingView.swift */; };
+
+		A5000000000000000000003A /* SettingsStore.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000018 /* SettingsStore.swift */; };
+
+		A5000000000000000000003B /* SettingsView.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000019 /* SettingsView.swift */; };
+
+		A5000000000000000000003C /* EventLog.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000001B /* EventLog.swift */; };
+
+		A5000000000000000000003D /* KeychainStore.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000001C /* KeychainStore.swift */; };
+
+		A5000000000000000000003E /* SessionNotifications.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000001D /* SessionNotifications.swift */; };
+
+		A5000000000000000000003F /* StayLog.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000001E /* StayLog.swift */; };
+
+		A50000000000000000000040 /* Backoff.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000001 /* Backoff.swift */; };
+
+		A50000000000000000000041 /* DurationChoices.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000002 /* DurationChoices.swift */; };
+
+		A50000000000000000000042 /* FailureStreak.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000003 /* FailureStreak.swift */; };
+
+		A50000000000000000000043 /* HelperProtocol.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000004 /* HelperProtocol.swift */; };
+
+		A50000000000000000000044 /* StayEvent.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000007 /* StayEvent.swift */; };
+
+		A50000000000000000000045 /* StayUpIdentity.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000008 /* StayUpIdentity.swift */; };
+
+		A50000000000000000000046 /* TimeFormatting.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000009 /* TimeFormatting.swift */; };
+
+		A50000000000000000000047 /* Localizable.xcstrings */ = {isa = PBXBuildFile; fileRef = A5000000000000000000000C /* Localizable.xcstrings */; };
+
+		A50000000000000000000048 /* InfoPlist.xcstrings */ = {isa = PBXBuildFile; fileRef = A5000000000000000000000B /* InfoPlist.xcstrings */; };
+
+		A50000000000000000000049 /* main.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000025 /* main.swift */; };
+
+		A5000000000000000000004A /* ClientAuthorization.swift */ = {isa = PBXBuildFile; fileRef = A5000000000000000000001F /* ClientAuthorization.swift */; };
+
+		A5000000000000000000004B /* HelperDelegate.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000020 /* HelperDelegate.swift */; };
+
+		A5000000000000000000004C /* HelperService.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000021 /* HelperService.swift */; };
+
+		A5000000000000000000004D /* LeaseCenter.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000022 /* LeaseCenter.swift */; };
+
+		A5000000000000000000004E /* PMSetRunner.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000023 /* PMSetRunner.swift */; };
+
+		A5000000000000000000004F /* HelperProtocol.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000004 /* HelperProtocol.swift */; };
+
+		A50000000000000000000050 /* PMSetCommand.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000005 /* PMSetCommand.swift */; };
+
+		A50000000000000000000051 /* PMSetOutput.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000006 /* PMSetOutput.swift */; };
+
+		A50000000000000000000052 /* StayUpIdentity.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000008 /* StayUpIdentity.swift */; };
+
+		A50000000000000000000053 /* main.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000027 /* main.swift */; };
+
+		A50000000000000000000054 /* HelperProtocol.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000004 /* HelperProtocol.swift */; };
+
+		A50000000000000000000055 /* StayUpIdentity.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000008 /* StayUpIdentity.swift */; };
+
+		A50000000000000000000056 /* LogicTests.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000028 /* LogicTests.swift */; };
+
+		A50000000000000000000057 /* Backoff.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000001 /* Backoff.swift */; };
+
+		A50000000000000000000058 /* DurationChoices.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000002 /* DurationChoices.swift */; };
+
+		A50000000000000000000059 /* FailureStreak.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000003 /* FailureStreak.swift */; };
+
+		A5000000000000000000005A /* PMSetCommand.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000005 /* PMSetCommand.swift */; };
+
+		A5000000000000000000005B /* PMSetOutput.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000006 /* PMSetOutput.swift */; };
+
+		A5000000000000000000005C /* StayEvent.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000007 /* StayEvent.swift */; };
+
+		A5000000000000000000005D /* TimeFormatting.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000009 /* TimeFormatting.swift */; };
+
+		A5000000000000000000005E /* StayUpHelper */ = {isa = PBXBuildFile; fileRef = A5000000000000000000002A /* StayUpHelper */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+
+		A5000000000000000000005F /* StayUpLoginCheck */ = {isa = PBXBuildFile; fileRef = A5000000000000000000002B /* StayUpLoginCheck */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+
+		A50000000000000000000060 /* local.stayup.helper.plist */ = {isa = PBXBuildFile; fileRef = A50000000000000000000024 /* local.stayup.helper.plist */; };
+
+		A50000000000000000000061 /* local.stayup.logincheck.plist */ = {isa = PBXBuildFile; fileRef = A50000000000000000000026 /* local.stayup.logincheck.plist */; };
+
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+
+		A50000000000000000000073 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A50000000000000000000077 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000070;
+			remoteInfo = StayUpHelper;
+		};
+
+		A50000000000000000000074 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A50000000000000000000077 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000071;
+			remoteInfo = StayUpLoginCheck;
+		};
+
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+
+		A50000000000000000000065 /* Copy Executables */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				A5000000000000000000005E /* StayUpHelper */,
+				A5000000000000000000005F /* StayUpLoginCheck */,
+			);
+			name = "Copy Executables";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A50000000000000000000066 /* Copy Launch Daemons */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchDaemons;
+			dstSubfolderSpec = 1;
+			files = (
+				A50000000000000000000060 /* local.stayup.helper.plist */,
+			);
+			name = "Copy Launch Daemons";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A50000000000000000000067 /* Copy Launch Agents */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchAgents;
+			dstSubfolderSpec = 1;
+			files = (
+				A50000000000000000000061 /* local.stayup.logincheck.plist */,
+			);
+			name = "Copy Launch Agents";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+
+		A50000000000000000000001 /* Backoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backoff.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000002 /* DurationChoices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DurationChoices.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000003 /* FailureStreak.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailureStreak.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000004 /* HelperProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperProtocol.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000005 /* PMSetCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PMSetCommand.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000006 /* PMSetOutput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PMSetOutput.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000007 /* StayEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StayEvent.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000008 /* StayUpIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StayUpIdentity.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000009 /* TimeFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeFormatting.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000000A /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000000B /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+
+		A5000000000000000000000C /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+
+		A5000000000000000000000D /* MenuBarLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarLabel.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000000E /* MenuPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuPanel.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000000F /* HotspotConnector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotspotConnector.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000010 /* InternetProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetProbe.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000011 /* LocationAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationAccess.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000012 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000013 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000014 /* PowerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerManager.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000015 /* PowerSourceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerSourceMonitor.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000016 /* PrivilegedHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegedHelper.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000017 /* SleepAssertion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepAssertion.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000018 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000019 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000001A /* StayUpApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StayUpApp.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000001B /* EventLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLog.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000001C /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000001D /* SessionNotifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionNotifications.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000001E /* StayLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StayLog.swift; sourceTree = "<group>"; };
+
+		A5000000000000000000001F /* ClientAuthorization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientAuthorization.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000020 /* HelperDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperDelegate.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000021 /* HelperService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperService.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000022 /* LeaseCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaseCenter.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000023 /* PMSetRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PMSetRunner.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000024 /* local.stayup.helper.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = local.stayup.helper.plist; sourceTree = "<group>"; };
+
+		A50000000000000000000025 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000026 /* local.stayup.logincheck.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = local.stayup.logincheck.plist; sourceTree = "<group>"; };
+
+		A50000000000000000000027 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000028 /* LogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogicTests.swift; sourceTree = "<group>"; };
+
+		A50000000000000000000029 /* StayUp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StayUp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		A5000000000000000000002A /* StayUpHelper */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = StayUpHelper; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		A5000000000000000000002B /* StayUpLoginCheck */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = StayUpLoginCheck; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		A5000000000000000000002C /* StayUpTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StayUpTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+
+		A50000000000000000000064 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A50000000000000000000069 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A5000000000000000000006B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A5000000000000000000006D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+
+		A5000000000000000000007A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000001 /* Backoff.swift */,
+				A50000000000000000000002 /* DurationChoices.swift */,
+				A50000000000000000000003 /* FailureStreak.swift */,
+				A50000000000000000000004 /* HelperProtocol.swift */,
+				A50000000000000000000005 /* PMSetCommand.swift */,
+				A50000000000000000000006 /* PMSetOutput.swift */,
+				A50000000000000000000007 /* StayEvent.swift */,
+				A50000000000000000000008 /* StayUpIdentity.swift */,
+				A50000000000000000000009 /* TimeFormatting.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+
+		A5000000000000000000007B /* StayUp */ = {
+			isa = PBXGroup;
+			children = (
+				A5000000000000000000007C /* MenuBar */,
+				A5000000000000000000007D /* Network */,
+				A5000000000000000000007E /* Onboarding */,
+				A5000000000000000000007F /* Power */,
+				A50000000000000000000080 /* Settings */,
+				A50000000000000000000081 /* Support */,
+				A5000000000000000000000A /* AppModel.swift */,
+				A5000000000000000000000B /* InfoPlist.xcstrings */,
+				A5000000000000000000000C /* Localizable.xcstrings */,
+				A5000000000000000000001A /* StayUpApp.swift */,
+			);
+			path = StayUp;
+			sourceTree = "<group>";
+		};
+
+		A5000000000000000000007C /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				A5000000000000000000000D /* MenuBarLabel.swift */,
+				A5000000000000000000000E /* MenuPanel.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+
+		A5000000000000000000007D /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				A5000000000000000000000F /* HotspotConnector.swift */,
+				A50000000000000000000010 /* InternetProbe.swift */,
+				A50000000000000000000011 /* LocationAccess.swift */,
+				A50000000000000000000012 /* NetworkMonitor.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+
+		A5000000000000000000007E /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000013 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+
+		A5000000000000000000007F /* Power */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000014 /* PowerManager.swift */,
+				A50000000000000000000015 /* PowerSourceMonitor.swift */,
+				A50000000000000000000016 /* PrivilegedHelper.swift */,
+				A50000000000000000000017 /* SleepAssertion.swift */,
+			);
+			path = Power;
+			sourceTree = "<group>";
+		};
+
+		A50000000000000000000080 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000018 /* SettingsStore.swift */,
+				A50000000000000000000019 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+
+		A50000000000000000000081 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				A5000000000000000000001B /* EventLog.swift */,
+				A5000000000000000000001C /* KeychainStore.swift */,
+				A5000000000000000000001D /* SessionNotifications.swift */,
+				A5000000000000000000001E /* StayLog.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+
+		A50000000000000000000082 /* StayUpHelper */ = {
+			isa = PBXGroup;
+			children = (
+				A5000000000000000000001F /* ClientAuthorization.swift */,
+				A50000000000000000000020 /* HelperDelegate.swift */,
+				A50000000000000000000021 /* HelperService.swift */,
+				A50000000000000000000022 /* LeaseCenter.swift */,
+				A50000000000000000000023 /* PMSetRunner.swift */,
+				A50000000000000000000024 /* local.stayup.helper.plist */,
+				A50000000000000000000025 /* main.swift */,
+			);
+			path = StayUpHelper;
+			sourceTree = "<group>";
+		};
+
+		A50000000000000000000083 /* StayUpLoginCheck */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000026 /* local.stayup.logincheck.plist */,
+				A50000000000000000000027 /* main.swift */,
+			);
+			path = StayUpLoginCheck;
+			sourceTree = "<group>";
+		};
+
+		A50000000000000000000084 /* StayUpTests */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000028 /* LogicTests.swift */,
+			);
+			path = StayUpTests;
+			sourceTree = "<group>";
+		};
+
+		A50000000000000000000078 = {
+			isa = PBXGroup;
+			children = (
+				A5000000000000000000007A /* Shared */,
+				A5000000000000000000007B /* StayUp */,
+				A50000000000000000000082 /* StayUpHelper */,
+				A50000000000000000000083 /* StayUpLoginCheck */,
+				A50000000000000000000084 /* StayUpTests */,
+				A50000000000000000000079 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+
+		A50000000000000000000079 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000029 /* StayUp.app */,
+				A5000000000000000000002A /* StayUpHelper */,
+				A5000000000000000000002B /* StayUpLoginCheck */,
+				A5000000000000000000002C /* StayUpTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+
+		A5000000000000000000006F /* StayUp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A50000000000000000000086 /* Build configuration list */;
+			buildPhases = (
+				A50000000000000000000062 /* Sources */,
+				A50000000000000000000064 /* Frameworks */,
+				A50000000000000000000063 /* Resources */,
+				A50000000000000000000065 /* Copy Executables */,
+				A50000000000000000000066 /* Copy Launch Daemons */,
+				A50000000000000000000067 /* Copy Launch Agents */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A50000000000000000000075 /* StayUpHelper */,
+				A50000000000000000000076 /* StayUpLoginCheck */,
+			);
+			name = StayUp;
+			productName = StayUp;
+			productReference = A50000000000000000000029 /* StayUp */;
+			productType = com.apple.product-type.application;
+		};
+
+		A50000000000000000000070 /* StayUpHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A50000000000000000000087 /* Build configuration list */;
+			buildPhases = (
+				A50000000000000000000068 /* Sources */,
+				A50000000000000000000069 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+
+			);
+			name = StayUpHelper;
+			productName = StayUpHelper;
+			productReference = A5000000000000000000002A /* StayUpHelper */;
+			productType = com.apple.product-type.tool;
+		};
+
+		A50000000000000000000071 /* StayUpLoginCheck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A50000000000000000000088 /* Build configuration list */;
+			buildPhases = (
+				A5000000000000000000006A /* Sources */,
+				A5000000000000000000006B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+
+			);
+			name = StayUpLoginCheck;
+			productName = StayUpLoginCheck;
+			productReference = A5000000000000000000002B /* StayUpLoginCheck */;
+			productType = com.apple.product-type.tool;
+		};
+
+		A50000000000000000000072 /* StayUpTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A50000000000000000000089 /* Build configuration list */;
+			buildPhases = (
+				A5000000000000000000006C /* Sources */,
+				A5000000000000000000006D /* Frameworks */,
+				A5000000000000000000006E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+
+			);
+			name = StayUpTests;
+			productName = StayUpTests;
+			productReference = A5000000000000000000002C /* StayUpTests */;
+			productType = com.apple.product-type.bundle.unit-test;
+		};
+
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+
+		A50000000000000000000077 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2600;
+				ORGANIZATIONNAME = StayUp;
+			};
+			buildConfigurationList = A50000000000000000000085 /* Build configuration list */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "pt-BR";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"pt-BR",
+				Base,
+			);
+			mainGroup = A50000000000000000000078;
+			productRefGroup = A50000000000000000000079 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A5000000000000000000006F /* StayUp */,
+				A50000000000000000000070 /* StayUpHelper */,
+				A50000000000000000000071 /* StayUpLoginCheck */,
+				A50000000000000000000072 /* StayUpTests */,
+			);
+		};
+
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+
+		A50000000000000000000063 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50000000000000000000047 /* Localizable.xcstrings */,
+				A50000000000000000000048 /* InfoPlist.xcstrings */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A5000000000000000000006E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+
+		A50000000000000000000062 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5000000000000000000002D /* StayUpApp.swift */,
+				A5000000000000000000002E /* AppModel.swift */,
+				A5000000000000000000002F /* MenuBarLabel.swift */,
+				A50000000000000000000030 /* MenuPanel.swift */,
+				A50000000000000000000031 /* PowerManager.swift */,
+				A50000000000000000000032 /* PowerSourceMonitor.swift */,
+				A50000000000000000000033 /* PrivilegedHelper.swift */,
+				A50000000000000000000034 /* SleepAssertion.swift */,
+				A50000000000000000000035 /* HotspotConnector.swift */,
+				A50000000000000000000036 /* InternetProbe.swift */,
+				A50000000000000000000037 /* LocationAccess.swift */,
+				A50000000000000000000038 /* NetworkMonitor.swift */,
+				A50000000000000000000039 /* OnboardingView.swift */,
+				A5000000000000000000003A /* SettingsStore.swift */,
+				A5000000000000000000003B /* SettingsView.swift */,
+				A5000000000000000000003C /* EventLog.swift */,
+				A5000000000000000000003D /* KeychainStore.swift */,
+				A5000000000000000000003E /* SessionNotifications.swift */,
+				A5000000000000000000003F /* StayLog.swift */,
+				A50000000000000000000040 /* Backoff.swift */,
+				A50000000000000000000041 /* DurationChoices.swift */,
+				A50000000000000000000042 /* FailureStreak.swift */,
+				A50000000000000000000043 /* HelperProtocol.swift */,
+				A50000000000000000000044 /* StayEvent.swift */,
+				A50000000000000000000045 /* StayUpIdentity.swift */,
+				A50000000000000000000046 /* TimeFormatting.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A50000000000000000000068 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50000000000000000000049 /* main.swift */,
+				A5000000000000000000004A /* ClientAuthorization.swift */,
+				A5000000000000000000004B /* HelperDelegate.swift */,
+				A5000000000000000000004C /* HelperService.swift */,
+				A5000000000000000000004D /* LeaseCenter.swift */,
+				A5000000000000000000004E /* PMSetRunner.swift */,
+				A5000000000000000000004F /* HelperProtocol.swift */,
+				A50000000000000000000050 /* PMSetCommand.swift */,
+				A50000000000000000000051 /* PMSetOutput.swift */,
+				A50000000000000000000052 /* StayUpIdentity.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A5000000000000000000006A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50000000000000000000053 /* main.swift */,
+				A50000000000000000000054 /* HelperProtocol.swift */,
+				A50000000000000000000055 /* StayUpIdentity.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A5000000000000000000006C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50000000000000000000056 /* LogicTests.swift */,
+				A50000000000000000000057 /* Backoff.swift */,
+				A50000000000000000000058 /* DurationChoices.swift */,
+				A50000000000000000000059 /* FailureStreak.swift */,
+				A5000000000000000000005A /* PMSetCommand.swift */,
+				A5000000000000000000005B /* PMSetOutput.swift */,
+				A5000000000000000000005C /* StayEvent.swift */,
+				A5000000000000000000005D /* TimeFormatting.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+
+		A50000000000000000000075 /* StayUpHelper */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000070 /* StayUpHelper */;
+			targetProxy = A50000000000000000000073 /* PBXContainerItemProxy */;
+		};
+
+		A50000000000000000000076 /* StayUpLoginCheck */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000071 /* StayUpLoginCheck */;
+			targetProxy = A50000000000000000000074 /* PBXContainerItemProxy */;
+		};
+
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+
+		A5000000000000000000008A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = "0";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = YES;
+			};
+			name = Debug;
+		};
+
+		A5000000000000000000008B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+			};
+			name = Release;
+		};
+
+		A5000000000000000000008C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = "0";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = YES;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = -;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				PRODUCT_NAME = StayUp;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stayup;
+				INFOPLIST_KEY_CFBundleDisplayName = StayUp;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.utilities;
+				INFOPLIST_KEY_NSLocationUsageDescription = "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está.";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+			};
+			name = Debug;
+		};
+
+		A5000000000000000000008D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = -;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				PRODUCT_NAME = StayUp;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stayup;
+				INFOPLIST_KEY_CFBundleDisplayName = StayUp;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.utilities;
+				INFOPLIST_KEY_NSLocationUsageDescription = "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está.";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+			};
+			name = Release;
+		};
+
+		A5000000000000000000008E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = "0";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = YES;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = -;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_NAME = StayUpHelper;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stayup.helper;
+			};
+			name = Debug;
+		};
+
+		A5000000000000000000008F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = -;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_NAME = StayUpHelper;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stayup.helper;
+			};
+			name = Release;
+		};
+
+		A50000000000000000000090 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = "0";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = YES;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = -;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_NAME = StayUpLoginCheck;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stayup.logincheck;
+			};
+			name = Debug;
+		};
+
+		A50000000000000000000091 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = -;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_NAME = StayUpLoginCheck;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stayup.logincheck;
+			};
+			name = Release;
+		};
+
+		A50000000000000000000092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = "0";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = YES;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = -;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				PRODUCT_NAME = StayUpTests;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stayup.tests;
+			};
+			name = Debug;
+		};
+
+		A50000000000000000000093 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "26.0";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = -;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				PRODUCT_NAME = StayUpTests;
+				PRODUCT_BUNDLE_IDENTIFIER = local.stayup.tests;
+			};
+			name = Release;
+		};
+
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+
+		A50000000000000000000085 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5000000000000000000008A /* Debug */,
+				A5000000000000000000008B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		A50000000000000000000086 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5000000000000000000008C /* Debug */,
+				A5000000000000000000008D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		A50000000000000000000087 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5000000000000000000008E /* Debug */,
+				A5000000000000000000008F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		A50000000000000000000088 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A50000000000000000000090 /* Debug */,
+				A50000000000000000000091 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		A50000000000000000000089 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A50000000000000000000092 /* Debug */,
+				A50000000000000000000093 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+/* End XCConfigurationList section */
+	};
+	rootObject = A50000000000000000000077 /* Project object */;
+}

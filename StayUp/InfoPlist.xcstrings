@@ -1,0 +1,28 @@
+{
+  "sourceLanguage": "pt-BR",
+  "strings": {
+    "NSLocationUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
