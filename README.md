@@ -4,6 +4,10 @@ StayUp é um app de barra de menus para o seu Mac. Ele mantém a máquina acorda
 
 Uso pessoal. Sem App Store e sem assinatura paga. Você compila no Xcode e roda no seu Mac.
 
+Código: https://github.com/erick-ribeiro/stayup
+
+Página pública, mantida neste repositório em `site/`: https://stayup.erick.page
+
 ## Aviso de calor
 
 Com a tampa fechada e o sono desligado, o Mac continua trabalhando sem a ventilação de uma tampa aberta. **Ele esquenta mais.** Não o deixe na mochila, na cama ou em qualquer lugar fechado enquanto o StayUp estiver ativo.
@@ -98,6 +102,8 @@ O registro em Preferências → Geral mostra queda, troca e horário. Sem senha.
 
 ## Desinstalar por completo
 
+A desinstalação tira três coisas: o flag `disablesleep` (volta para 0), o daemon `local.stayup.helper` e o agente de login `local.stayup.logincheck`.
+
 Pelo app: Preferências → Geral → **Desinstalar StayUp**. Isso encerra a sessão, remove o daemon, o agente de login e o item de abrir no login, apaga as senhas do Keychain, apaga o registro e restaura o sono. Depois arraste `/Applications/StayUp.app` para o Lixo.
 
 Pelo Terminal, se o app já não abrir:
@@ -137,3 +143,15 @@ No Xcode, ⌘U roda a lógica que não precisa de hardware: os únicos argumento
 - `Settings` — preferências e a janela Energia, Rede, Geral
 
 O daemon (`StayUpHelper`) só roda `pmset`. Ele não vê a senha do Wi-Fi. O agente `StayUpLoginCheck` roda no login e, se o StayUp não estiver aberto, pede ao daemon para deixar `disablesleep` em 0.
+
+## Página pública
+
+A página em `site/` explica o app, o aviso de calor e como compilar a partir deste repositório. Ela não mantém o Mac acordado. Isso continua sendo o binário compilado no Xcode.
+
+```bash
+cd site
+npm install
+npm run dev
+```
+
+O endereço publicado é https://stayup.erick.page. O código do app e desta página está em https://github.com/erick-ribeiro/stayup.
