@@ -63,6 +63,7 @@
 		A50000000000000000000047 /* Localizable.xcstrings */ = {isa = PBXBuildFile; fileRef = A5000000000000000000000C /* Localizable.xcstrings */; };
 
 		A50000000000000000000048 /* InfoPlist.xcstrings */ = {isa = PBXBuildFile; fileRef = A5000000000000000000000B /* InfoPlist.xcstrings */; };
+		A500000000000000000000B1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A500000000000000000000B0 /* Assets.xcassets */; };
 
 		A50000000000000000000049 /* main.swift */ = {isa = PBXBuildFile; fileRef = A50000000000000000000025 /* main.swift */; };
 
@@ -200,6 +201,7 @@
 		A5000000000000000000000A /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 
 		A5000000000000000000000B /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		A500000000000000000000B0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 
 		A5000000000000000000000C /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 
@@ -333,6 +335,7 @@
 				A5000000000000000000007F /* Power */,
 				A50000000000000000000080 /* Settings */,
 				A50000000000000000000081 /* Support */,
+				A500000000000000000000B0 /* Assets.xcassets */,
 				A5000000000000000000000A /* AppModel.swift */,
 				A5000000000000000000000B /* InfoPlist.xcstrings */,
 				A5000000000000000000000C /* Localizable.xcstrings */,
@@ -589,6 +592,7 @@
 			files = (
 				A50000000000000000000047 /* Localizable.xcstrings */,
 				A50000000000000000000048 /* InfoPlist.xcstrings */,
+				A500000000000000000000B1 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -790,7 +794,8 @@
 				PRODUCT_NAME = StayUp;
 				PRODUCT_BUNDLE_IDENTIFIER = local.stayup;
 				INFOPLIST_KEY_CFBundleDisplayName = StayUp;
-				INFOPLIST_KEY_LSUIElement = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_KEY_LSUIElement = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.utilities;
 				INFOPLIST_KEY_NSLocationUsageDescription = "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está.";
@@ -830,7 +835,8 @@
 				PRODUCT_NAME = StayUp;
 				PRODUCT_BUNDLE_IDENTIFIER = local.stayup;
 				INFOPLIST_KEY_CFBundleDisplayName = StayUp;
-				INFOPLIST_KEY_LSUIElement = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_KEY_LSUIElement = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.utilities;
 				INFOPLIST_KEY_NSLocationUsageDescription = "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "O StayUp lê o nome da rede Wi-Fi para saber se você está na rede principal ou no hotspot. O macOS exige a permissão de Localização para isso. O app não usa GPS e não registra onde você está.";

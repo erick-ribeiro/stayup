@@ -2,7 +2,6 @@ import AppKit
 import SwiftUI
 
 struct MenuPanel: View {
-    @Environment(\.openWindow) private var openWindow
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.colorSchemeContrast) private var contrast
     @Namespace private var glassNamespace
@@ -11,7 +10,6 @@ struct MenuPanel: View {
     @State private var minutes = 0
     @State private var showHeat = false
     @State private var pendingMinutes: Int?
-    @State private var offeredOnboarding = false
 
     private var model: AppModel { AppModel.shared }
     private var power: PowerManager { model.power }
@@ -36,14 +34,6 @@ struct MenuPanel: View {
         .padding(16)
         .frame(width: 360)
         .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
-        .task {
-            guard !offeredOnboarding else { return }
-            offeredOnboarding = true
-            if !settings.didFinishOnboarding {
-                NSApp.activate()
-                openWindow(id: "onboarding")
-            }
-        }
     }
 
     private var sessionCard: some View {
@@ -88,7 +78,7 @@ struct MenuPanel: View {
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     } else if !power.isActive {
-                        Text("O Mac pode dormir normalmente.")
+                        Text("O Mac pode dormir. A lua fica na barra de menus.")
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     }
