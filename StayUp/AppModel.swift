@@ -10,6 +10,7 @@ final class AppModel {
     let power = PowerManager()
     let network = NetworkMonitor()
     let notifications = SessionNotifications()
+    var settingsTab = 0
 
     private var didStart = false
 

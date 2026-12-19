@@ -18,11 +18,14 @@ struct PowerSnapshot: Equatable {
 
 enum PowerSourceReader {
     static func snapshot() -> PowerSnapshot {
+        let adapterConnected = IOPSCopyExternalPowerAdapterDetails()?.takeRetainedValue() != nil
         guard let blob = IOPSCopyPowerSourcesInfo()?.takeRetainedValue() else {
-            return .desktop
+            return PowerSnapshot(onAC: adapterConnected, batteryPercent: nil)
         }
+        let providing = IOPSGetProvidingPowerSourceType(blob)?.takeUnretainedValue() as String?
+        var onAC = adapterConnected || providing == (kIOPSACPowerValue as String)
         guard let list = IOPSCopyPowerSourcesList(blob)?.takeRetainedValue() as? [CFTypeRef] else {
-            return .desktop
+            return PowerSnapshot(onAC: onAC, batteryPercent: nil)
         }
         for source in list {
             guard let raw = IOPSGetPowerSourceDescription(blob, source)?.takeUnretainedValue() else { continue }
@@ -31,11 +34,13 @@ enum PowerSourceReader {
             guard type == nil || type == (kIOPSInternalBatteryType as String) else { continue }
             guard description[kIOPSCurrentCapacityKey as String] != nil else { continue }
             let state = description[kIOPSPowerSourceStateKey as String] as? String
-            let onAC = state == (kIOPSACPowerValue as String)
-            let percent = percent(in: description)
-            return PowerSnapshot(onAC: onAC, batteryPercent: percent)
+            let charging = (description[kIOPSIsChargingKey as String] as? NSNumber)?.boolValue ?? false
+            if state == (kIOPSACPowerValue as String) || charging {
+                onAC = true
+            }
+            return PowerSnapshot(onAC: onAC, batteryPercent: percent(in: description))
         }
-        return .desktop
+        return PowerSnapshot(onAC: onAC, batteryPercent: nil)
     }
 
     private static func percent(in description: [String: Any]) -> Int? {

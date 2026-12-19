@@ -3,6 +3,7 @@ import SwiftUI
 
 extension Notification.Name {
     static let stayUpShowPanel = Notification.Name("stayup.showPanel")
+    static let stayUpShowSettings = Notification.Name("stayup.showSettings")
 }
 
 @main
@@ -22,6 +23,11 @@ struct StayUpApp: App {
         }
         .windowResizability(.contentSize)
         .defaultPosition(.topTrailing)
+
+        Window("Preferências", id: "settings") {
+            SettingsView()
+        }
+        .windowResizability(.contentSize)
 
         Settings {
             SettingsView()

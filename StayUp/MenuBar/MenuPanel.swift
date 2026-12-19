@@ -61,7 +61,7 @@ struct MenuPanel: View {
                     .symbolEffect(.pulse, isActive: power.isActive && !reduceMotion)
                     .frame(width: 36)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(power.isActive ? "Acordado" : "Em espera")
+                    Text(power.isActive ? "Acordado" : "Pode dormir")
                         .font(.headline)
                     Text(power.isActive ? power.longRemaining(at: context.date) : idleHeadline)
                         .font(.largeTitle.weight(.semibold))
@@ -78,7 +78,7 @@ struct MenuPanel: View {
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     } else if !power.isActive {
-                        Text("O Mac pode dormir. A lua fica na barra de menus.")
+                        Text("Escolha um tempo para manter o Mac acordado.")
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     }
@@ -86,7 +86,7 @@ struct MenuPanel: View {
                 Spacer(minLength: 0)
             }
             .accessibilityElement(children: .combine)
-            .accessibilityLabel(power.isActive ? "StayUp acordado" : "StayUp em espera")
+            .accessibilityLabel(power.isActive ? "StayUp acordado" : "StayUp pode dormir")
             .accessibilityValue(power.spokenRemaining(at: context.date))
         }
         .padding(14)
@@ -122,22 +122,13 @@ struct MenuPanel: View {
 
     private var customStart: some View {
         VStack(alignment: .leading, spacing: 8) {
+            Text("Tempo personalizado")
+                .font(.caption)
+                .foregroundStyle(.secondary)
             HStack(spacing: 12) {
-                Stepper(value: $hours, in: 0...24) {
-                    Text("\(hours) h")
-                        .monospacedDigit()
-                        .frame(minWidth: 36, alignment: .leading)
-                }
-                .accessibilityLabel("Horas")
-                Spacer(minLength: 8)
-                Stepper(value: $minutes, in: 0...minuteLimit) {
-                    Text("\(minutes) min")
-                        .monospacedDigit()
-                        .frame(minWidth: 52, alignment: .leading)
-                }
-                .accessibilityLabel("Minutos")
+                durationField(title: "Horas", value: $hours, range: 0...24)
+                durationField(title: "Minutos", value: $minutes, range: 0...minuteLimit)
             }
-            .frame(maxWidth: .infinity)
             .onChange(of: hours) { _, newValue in
                 if newValue >= 24 { minutes = 0 }
             }
@@ -200,44 +191,50 @@ struct MenuPanel: View {
     }
 
     private var networkCard: some View {
-        HStack(alignment: .center, spacing: 10) {
-            Image(systemName: network.path.symbol)
-                .font(.title3)
-                .symbolEffect(.bounce, value: network.path)
-                .frame(width: 28)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(network.ssid ?? "Sem nome de rede")
-                    .font(.body.weight(.medium))
-                    .lineLimit(1)
-                Text(network.statusLine)
-                    .font(.caption)
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(alignment: .center, spacing: 10) {
+                Image(systemName: network.path.symbol)
+                    .font(.title3)
+                    .symbolEffect(.bounce, value: network.path)
+                    .frame(width: 28)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(network.ssid ?? "Sem nome de rede")
+                        .font(.body.weight(.medium))
+                        .lineLimit(1)
+                    Text(network.statusLine)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+                Text(network.path.title)
+                    .font(.caption.weight(.semibold))
                     .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
             }
-            Spacer(minLength: 0)
-            Text(network.path.title)
-                .font(.caption.weight(.semibold))
-                .foregroundStyle(.secondary)
+            Button(settings.hotspotSSID.isEmpty ? "Escolher rede de reserva" : "Rede de reserva: \(settings.hotspotSSID)") {
+                openSettings(tab: 1)
+            }
+            .buttonStyle(.glass)
+            .frame(maxWidth: .infinity)
         }
         .padding(12)
         .glassEffect(.regular, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-        .accessibilityElement(children: .combine)
     }
 
     private var footer: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Label(power.power.summary, systemImage: power.power.onAC ? "powerplug.fill" : "battery.25percent")
+            Label(power.power.summary, systemImage: batterySymbol)
                 .font(.caption)
                 .foregroundStyle(.secondary)
             if settings.onlyOnAC {
-                Text("Só funciona na tomada")
+                Text(power.power.onAC ? "Só funciona na tomada" : "Só funciona na tomada. Ligue o carregador, ou desligue essa opção em Preferências.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             HStack {
                 Button("Preferências") {
-                    NSApp.activate()
-                    NSApp.sendAction(Selector(("showSettingsWindow:")), to: nil, from: nil)
+                    openSettings(tab: 0)
                 }
                 .buttonStyle(.glass)
                 Spacer()
@@ -247,6 +244,40 @@ struct MenuPanel: View {
                 .buttonStyle(.glass)
             }
         }
+    }
+
+    private var batterySymbol: String {
+        guard let percent = power.power.batteryPercent else { return "powerplug.fill" }
+        let level: String
+        switch percent {
+        case 88...: level = "battery.100percent"
+        case 63..<88: level = "battery.75percent"
+        case 38..<63: level = "battery.50percent"
+        case 13..<38: level = "battery.25percent"
+        default: level = "battery.0percent"
+        }
+        return power.power.onAC ? "\(level).bolt" : level
+    }
+
+    private func durationField(title: String, value: Binding<Int>, range: ClosedRange<Int>) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(title)
+                .font(.caption)
+                .foregroundStyle(.secondary)
+            Stepper(value: value, in: range) {
+                Text("\(value.wrappedValue)")
+                    .font(.title3.monospacedDigit())
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .accessibilityLabel(title)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private func openSettings(tab: Int) {
+        AppModel.shared.settingsTab = tab
+        NSApp.activate()
+        NotificationCenter.default.post(name: .stayUpShowSettings, object: nil)
     }
 
     private var idleHeadline: String {

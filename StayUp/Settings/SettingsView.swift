@@ -4,16 +4,19 @@ import SwiftUI
 
 struct SettingsView: View {
     @Environment(\.openWindow) private var openWindow
-    private var model: AppModel { AppModel.shared }
 
     var body: some View {
-        TabView {
+        @Bindable var model = AppModel.shared
+        TabView(selection: $model.settingsTab) {
             EnergySettings()
                 .tabItem { Label("Energia", systemImage: "bolt.fill") }
+                .tag(0)
             NetworkSettings()
                 .tabItem { Label("Rede", systemImage: "wifi") }
+                .tag(1)
             GeneralSettings(openWindow: openWindow)
                 .tabItem { Label("Geral", systemImage: "gearshape") }
+                .tag(2)
         }
         .frame(width: 560, height: 520)
     }

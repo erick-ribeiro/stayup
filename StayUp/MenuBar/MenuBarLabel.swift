@@ -14,5 +14,9 @@ struct MenuBarLabel: View {
                 NSApp.activate()
                 openWindow(id: "panel")
             }
+            .onReceive(NotificationCenter.default.publisher(for: .stayUpShowSettings)) { _ in
+                NSApp.activate()
+                openWindow(id: "settings")
+            }
     }
 }
