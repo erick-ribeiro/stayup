@@ -6,7 +6,7 @@ Uso pessoal. Sem App Store e sem assinatura paga. Você compila no Xcode e roda 
 
 Código: https://github.com/erick-ribeiro/stayup
 
-Página pública, mantida neste repositório em `site/`: https://stayup.erick.page
+Página pública, mantida neste repositório: https://stayup.erick.page
 
 ## Aviso de calor
 
@@ -146,10 +146,9 @@ O daemon (`StayUpHelper`) só roda `pmset`. Ele não vê a senha do Wi-Fi. O age
 
 ## Página pública
 
-A página em `site/` explica o app, o aviso de calor e como compilar a partir deste repositório. Ela não mantém o Mac acordado. Isso continua sendo o binário compilado no Xcode.
+A página na raiz deste repositório explica o app, o aviso de calor e como compilar a partir deste repositório. Ela não mantém o Mac acordado. Isso continua sendo o binário compilado no Xcode. A mesma página também está em `site/`.
 
 ```bash
-cd site
 npm install
 npm run dev
 ```
