@@ -63,7 +63,7 @@ struct MenuPanel: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(power.isActive ? "Acordado" : "Em espera")
                         .font(.headline)
-                    Text(power.longRemaining(at: context.date))
+                    Text(power.isActive ? power.longRemaining(at: context.date) : idleHeadline)
                         .font(.largeTitle.weight(.semibold))
                         .monospacedDigit()
                         .foregroundStyle(power.isEndingSoon && contrast != .increased ? AnyShapeStyle(.orange) : AnyShapeStyle(.primary))
@@ -96,43 +96,61 @@ struct MenuPanel: View {
     }
 
     private var presets: some View {
-        LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
-            ForEach(DurationChoices.all) { choice in
-                Button(choice.title) {
-                    requestStart(choice.minutes)
+        VStack(spacing: 8) {
+            ForEach(Array(stride(from: 0, to: DurationChoices.all.count, by: 2)), id: \.self) { index in
+                HStack(spacing: 8) {
+                    presetButton(DurationChoices.all[index])
+                    if index + 1 < DurationChoices.all.count {
+                        presetButton(DurationChoices.all[index + 1])
+                    }
                 }
-                .frame(maxWidth: .infinity)
-                .buttonStyle(.glass)
-                .glassEffectID(choice.id, in: glassNamespace)
             }
         }
+        .frame(maxWidth: .infinity)
+    }
+
+    private func presetButton(_ choice: DurationChoice) -> some View {
+        Button {
+            requestStart(choice.minutes)
+        } label: {
+            Text(choice.title)
+                .frame(maxWidth: .infinity)
+        }
+        .buttonStyle(.glass)
+        .glassEffectID(choice.id, in: glassNamespace)
     }
 
     private var customStart: some View {
         VStack(alignment: .leading, spacing: 8) {
-            HStack {
+            HStack(spacing: 12) {
                 Stepper(value: $hours, in: 0...24) {
                     Text("\(hours) h")
                         .monospacedDigit()
+                        .frame(minWidth: 36, alignment: .leading)
                 }
                 .accessibilityLabel("Horas")
+                Spacer(minLength: 8)
                 Stepper(value: $minutes, in: 0...minuteLimit) {
                     Text("\(minutes) min")
                         .monospacedDigit()
+                        .frame(minWidth: 52, alignment: .leading)
                 }
                 .accessibilityLabel("Minutos")
             }
+            .frame(maxWidth: .infinity)
             .onChange(of: hours) { _, newValue in
                 if newValue >= 24 { minutes = 0 }
             }
             Text(customCaption)
                 .font(.caption)
                 .foregroundStyle(.secondary)
-            Button("Ativar") {
+            Button {
                 let custom = hours * 60 + minutes
                 requestStart(DurationChoices.resolve(customMinutes: custom, defaultChoice: settings.defaultChoice))
+            } label: {
+                Text("Ativar")
+                    .frame(maxWidth: .infinity)
             }
-            .frame(maxWidth: .infinity)
             .buttonStyle(.glassProminent)
             .glassEffectID("activate", in: glassNamespace)
         }
@@ -229,6 +247,11 @@ struct MenuPanel: View {
                 .buttonStyle(.glass)
             }
         }
+    }
+
+    private var idleHeadline: String {
+        if settings.defaultChoice < 0 { return "Até você desligar" }
+        return TimeFormatting.long(remaining: settings.defaultChoice * 60)
     }
 
     private var minuteLimit: Int { hours >= 24 ? 0 : 59 }
